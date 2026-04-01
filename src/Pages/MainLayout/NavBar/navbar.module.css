@@ -1,0 +1,80 @@
+.nav_container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: var(--white-color);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav_container .logo_box {
+    display: flex;
+    align-items: center;
+}
+
+.nav_container .logo_box .logo {
+    width: 40px;
+    margin-right: 10px;
+}
+
+
+
+.nav_container .nav_list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav_container .nav_list .nav_item {
+    list-style: none;
+}
+
+.nav_container .nav_list .nav_item a {
+    text-decoration: none;
+    color: var(--theme-color-text);
+    font-weight: 500;
+}
+
+.nav_container .nav_list .nav_item a:hover {
+    color: var(--theme-color);
+}
+
+.nav_container .nav_list .nav_item a.active {
+    color: var(--theme-color);
+    border-bottom: 1px solid var(--theme-color);
+}
+
+.nav_container .nav_list .nav_item a.active:hover {
+    color: var(--theme-color);
+    border-bottom: 1px solid var(--theme-color);
+}
+
+.nav_container .nav_list .nav_item a.active:active {
+    color: var(--theme-color);
+    border-bottom: 1px solid var(--theme-color);
+}
+
+.nav_container .nav_settings_box {
+    display: flex;
+    gap: 20px;
+}
+
+@media screen and (max-width: 768px) {
+    .nav_container .nav_settings_box {
+        display: none;
+    }
+    .nav_container .nav_list {
+        display: none;
+    }
+    .nav_container .nav_menu_box {
+        display: flex;
+    }
+    .nav_container .nav_menu_box .nav_menu {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+    
+}

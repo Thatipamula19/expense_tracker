@@ -1,15 +1,12 @@
 import React from "react";
+import NavBar from "./NavBar/NavBar";
+import AmountTrackerCards from "../../components/dashboard/AmountTrackerCards/AmountTrackerCards";
 
 const MainLayout = () => {
 	return (
 		<>
-			<section>
-				{/* SIDE BAR */}
-				<div>
-					{/* NAVBAR */}
-					{/* RESPECTIVE VIEW */}
-				</div>
-			</section>
+			<NavBar />
+			<AmountTrackerCards />
 		</>
 	);
 };

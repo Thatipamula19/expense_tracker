@@ -1,3 +1,30 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+:root {
+	--font-family: "Proxima Nova", sans-serif;
+	--font-size-base: 16px;
+	--font-weight-base: 400;
+	--white-color: #fff;
+	--theme-color: #00B894;
+	--theme-color-light: #E6F7F7;
+	--theme-color-dark: #009688;
+	--theme-color-text: #64748B;
+	--theme-color-text-light: #F9FAFB;
+	--theme-color-text-dark: #1E293B;
+	--theme-button-color: var(--theme-color);
+	--theme-button-color-hover: #00DCA0;
+	--theme-button-color-disabled: #BEEBD8;
+	--theme-color-text-negative: #EF4444;
+}
+
 @font-face {
 	font-family: "Proxima Nova";
 	src: url("/public/fonts/ProximaNova/ProximaNova-Bold.woff") format("woff");

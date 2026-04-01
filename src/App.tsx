@@ -5,6 +5,7 @@ import SignIn from "./Pages/Auth/SignIn";
 import SignUp from "./Pages/Auth/SignUp";
 import Landing from "./Pages/Landing/Landing";
 import Toaster from "./components/Toaster/Toaster";
+import MainLayout from "./Pages/MainLayout/MainLayout";
 
 function App() {
 	return (
@@ -16,6 +17,7 @@ function App() {
 					<Route path="/sign-up" element={<SignUp />} />
 					<Route path="/forgot-password" element={<ForgotPassword />} />
 					<Route path="/reset-password" element={<ResetPassword />} />
+					<Route path="/dashboard" element={<MainLayout />} />
 				</Routes>
 				<Toaster />
 			</BrowserRouter>
